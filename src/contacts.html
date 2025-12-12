@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Главная</title>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .sidebar {
+            background-color: #262a2d;
+            min-height: 100vh;
+        }
+        .sidebar .btn {
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        .sidebar .btn:hover {
+            transform: translateX(5px);
+        }
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            border-radius: 10px 10px 0 0 !important;
+            font-weight: bold;
+        }
+        .pricing-card-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        .container-main {
+            padding: 20px;
+            flex: 1;
+        }
+        .welcome-message {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .footer {
+            background-color: #262a2d;
+            color: white;
+            padding: 20px 0;
+            margin-top: auto;
+            border-top: 1px solid #343a40;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .footer-dropdown {
+            margin-left: auto;
+        }
+        @media (max-width: 768px) {
+            .sidebar {
+                min-height: auto;
+            }
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-dropdown {
+                margin-left: 0;
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row flex-grow-1">
+            <!-- Sidebar -->
+            <div class="col-md-2 p-0 sidebar">
+                <div class="p-3">
+                    <p class="h5 text-white">🏠 <b>Меню</b></p>
+                    <hr class="bg-white">
+                    <a href="index.html" class="text-decoration-none">
+                            <button class="btn btn-primary text-start w-100 p-2 mt-2" type="button">Главная</button>
+                        </a>
+
+                    <div class="d-grid gap-2">
+                        <a href="categories.html" class="text-decoration-none">
+                            <button class="btn btn-primary text-start w-100 p-2 mt-2" type="button">Категории</button>
+                        </a>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <div class="d-grid gap-2">
+                        <button class="btn btn-outline-primary text-white text-start w-100 p-2 mt-2" type="button" disabled>Контакты</button>
+                    </div>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <a href="catalog.html" class="text-decoration-none">
+                            <button class="btn btn-primary text-start w-100 p-2 mt-2" type="button">Заказы</button>
+                        </a>
+                    </div>
+
+                </div>
+                <!-- Footer with Dropdown -->
+                <footer class="footer">
+                    <div class="container">
+                        <div class="footer-content">
+
+                            <div class="footer-dropdown">
+                                <div class="position-absolute bottom-0 start-0">
+                                <button type="button" style="background-color:transparent" class="btn btn-secondary dropdown-toggle ms-2 pe-3" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Пользователь
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li><a class="dropdown-item" href="#">Профиль</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#">Выход</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+
+
+
+            <!-- Main Content -->
+            <div class="col-md-10 p-0 d-flex flex-column">
+                <div class="container-main">
+
+                    <!-- Product Cards -->
+                    <h2 class="mt-5 mb-5 pb-1 text-center">Контакты</h2>
+
+
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <!-- Product 1 -->
+                        <div class="col">
+                            <div class="card mb-3 box-shadow">
+                                <form>
+                                    <div class="mt-3 mb-2 me-3 ms-3 flex-grow-1">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Имя</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="1"></textarea>
+                                    </div>
+
+
+                                    <div class="mt-1 mb-2 me-3 ms-3 flex-grow-1">
+                                        <label for="exampleFormControlInput1" class="form-label">Почта</label>
+                                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                                    </div>
+                                    <div class="mt-1 mb-2 me-3 ms-3 flex-grow-1">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Сообщение</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                    </div>
+                                    <div class="mt-1 mb-1 me-3 ms-3 flex-grow-1">
+                                        <button type="submit" class="btn btn-primary">Отправить</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col">
+                            <p class="h4"><b>Наши контакты</b></p>
+                            <p class="h6">Пусть бегут неуклюже, пешеходы по лужам</p>
+                            <p class="h6">И вода по асфальту рекооооой</p>
+                            <p class="h6">Ведь не ясно прохожим, в этот день непогожий</p>
+                            <p class="h6">Отчего я веселый такой</p>
+                        </div>
+                    </div>
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
